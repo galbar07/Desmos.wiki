@@ -1,4 +1,4 @@
-Welcome to the Assigment-2-OP wiki!
+Welcome to the Assigment-1-OP wiki!
 This program represent group of functions such as complexfunction,monom and polynom , each function has it's own method which i'll explain later 👍 
 
 This program lets you draw and design different functions.
