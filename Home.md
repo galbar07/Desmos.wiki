@@ -3,7 +3,7 @@ This program represent group of functions such as complexfunction,monom and poly
 
 This program lets you draw and design different functions.
 
-![](https://github.com/galbar07/Assigment-2-OP/blob/master/Capture.JPG) 
+![](https://github.com/galbar07/Desmos/blob/master/Capture.JPG) 
 
 
 
